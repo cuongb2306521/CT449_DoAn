@@ -1,0 +1,44 @@
+[{
+  "_id": {
+    "$oid": "6b0ec69ec04bb72edec528e8"
+  },
+  "MSNV": "1",
+  "HoTenNV": "Phạm Quốc Bảo",
+  "Password": "123",
+  "ChucVu": "Admin",
+  "DiaChi": "Ninh Kiều, Cần Thơ",
+  "SoDienThoai": "0933111222"
+},
+{
+  "_id": {
+    "$oid": "6b0ec69ec04bb72edec528e9"
+  },
+  "MSNV": "2",
+  "HoTenNV": "Võ Thanh Thảo",
+  "Password": "123",
+  "ChucVu": "Book Manager",
+  "DiaChi": "Ninh Kiều, Cần Thơ",
+  "SoDienThoai": "0933444555"
+},
+{
+  "_id": {
+    "$oid": "6b11e0a6fa3e2a39a6d6f8df"
+  },
+  "MSNV": "4",
+  "HoTenNV": "Nguyễn Chí Cường",
+  "Password": "$2b$10$B7JzBXtCMyVTr7Ctm1/rge6ZoktvRvsbTL9YiNJtfDmlCKF1Ef7yi",
+  "ChucVu": "Admin",
+  "DiaChi": "Mega Mind",
+  "SoDienThoai": "0987654322"
+},
+{
+  "_id": {
+    "$oid": "6b11e389fa3e2a39a6d6f8e0"
+  },
+  "MSNV": "3",
+  "HoTenNV": "Nguyễn Chí Cường",
+  "Password": "$2b$10$r5xSlPLBj5qsEANmZhd48ub5.VaahBnIjeMhGwcJyAeP5tFRzJJVm",
+  "ChucVu": "Employee",
+  "DiaChi": "New Super Mario",
+  "SoDienThoai": "0987654321"
+}]

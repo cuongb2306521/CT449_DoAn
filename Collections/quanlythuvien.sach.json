@@ -1,0 +1,132 @@
+[{
+  "_id": {
+    "$oid": "6b0d973baf9d6327142539d4"
+  },
+  "MaSach": "S001",
+  "TenSach": "Số Đỏ",
+  "DonGia": 85000,
+  "SoQuyen": 20,
+  "NamXuatBan": 1936,
+  "MaNXB": "NXB01",
+  "NguonGoc_TacGia": "Vũ Trọng Phụng"
+},
+{
+  "_id": {
+    "$oid": "6b0d973baf9d6327142539d5"
+  },
+  "MaSach": "S002",
+  "TenSach": "Dế Mèn Phiêu Lưu Ký",
+  "DonGia": 75000,
+  "SoQuyen": 25,
+  "NamXuatBan": 1941,
+  "MaNXB": "NXB02",
+  "NguonGoc_TacGia": "Tô Hoài"
+},
+{
+  "_id": {
+    "$oid": "6b0e85ec04fbbe93741bd64e"
+  },
+  "MaSach": "S003",
+  "TenSach": "Ai đã đặt tên cho dòng sông?",
+  "DonGia": 85000,
+  "SoQuyen": 20,
+  "NamXuatBan": 1984,
+  "MaNXB": "NXB01",
+  "NguonGoc_TacGia": "Hoàng Phủ Ngọc Tường"
+},
+{
+  "_id": {
+    "$oid": "6b0e85ec04fbbe93741bd64f"
+  },
+  "MaSach": "S004",
+  "TenSach": "Vợ nhặt",
+  "DonGia": 75000,
+  "SoQuyen": 25,
+  "NamXuatBan": 1962,
+  "MaNXB": "NXB02",
+  "NguonGoc_TacGia": "Kim Lân"
+},
+{
+  "_id": {
+    "$oid": "6b0e85ec04fbbe93741bd650"
+  },
+  "MaSach": "S005",
+  "TenSach": "Chí Phèo",
+  "DonGia": 68000,
+  "SoQuyen": 18,
+  "NamXuatBan": 1941,
+  "MaNXB": "NXB01",
+  "NguonGoc_TacGia": "Nam Cao"
+},
+{
+  "_id": {
+    "$oid": "6b0e85ec04fbbe93741bd651"
+  },
+  "MaSach": "S006",
+  "TenSach": "Tắt Đèn",
+  "DonGia": 72000,
+  "SoQuyen": 15,
+  "NamXuatBan": 1937,
+  "MaNXB": "NXB03",
+  "NguonGoc_TacGia": "Ngô Tất Tố"
+},
+{
+  "_id": {
+    "$oid": "6b0e85ec04fbbe93741bd652"
+  },
+  "MaSach": "S007",
+  "TenSach": "Cho Tôi Xin Một Vé Đi Tuổi Thơ",
+  "DonGia": 90000,
+  "SoQuyen": 30,
+  "NamXuatBan": 2008,
+  "MaNXB": "NXB04",
+  "NguonGoc_TacGia": "Nguyễn Nhật Ánh"
+},
+{
+  "_id": {
+    "$oid": "6b0e85ec04fbbe93741bd653"
+  },
+  "MaSach": "S008",
+  "TenSach": "Nhà Giả Kim",
+  "DonGia": 79000,
+  "SoQuyen": 22,
+  "NamXuatBan": 1988,
+  "MaNXB": "NXB03",
+  "NguonGoc_TacGia": "Paulo Coelho"
+},
+{
+  "_id": {
+    "$oid": "6b0e85ec04fbbe93741bd654"
+  },
+  "MaSach": "S009",
+  "TenSach": "Hoàng Tử Bé",
+  "DonGia": 65000,
+  "SoQuyen": 28,
+  "NamXuatBan": 1943,
+  "MaNXB": "NXB02",
+  "NguonGoc_TacGia": "Antoine de Saint-Exupéry"
+},
+{
+  "_id": {
+    "$oid": "6b0e85ec04fbbe93741bd655"
+  },
+  "MaSach": "S010",
+  "TenSach": "Ông Già Và Biển Cả",
+  "DonGia": 70000,
+  "SoQuyen": 12,
+  "NamXuatBan": 1952,
+  "MaNXB": "NXB01",
+  "NguonGoc_TacGia": "Ernest Hemingway"
+},
+{
+  "_id": {
+    "$oid": "6b1276ffe8003af675cb5168"
+  },
+  "MaSach": "S011",
+  "TenSach": "Regressor's Tale of Cultivation",
+  "DonGia": 100000,
+  "SoQuyen": 20,
+  "NamXuatBan": 2026,
+  "MaNXB": "NXB01",
+  "NguonGoc_TacGia": "Tremendous"
+}]

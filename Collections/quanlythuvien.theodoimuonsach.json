@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "6b120ab2f4cde594b4eeaf2d"
+  },
+  "MaDocGia": "DG001",
+  "MaSach": "S003",
+  "MSNV": "3",
+  "NgayMuon": {
+    "$date": "2026-12-04T00:34:58.517Z"
+  },
+  "NgayTra": {
+    "$date": "2026-12-04T00:00:00.000Z"
+  },
+  "TrangThai": "Đang mượn"
+},
+{
+  "_id": {
+    "$oid": "6b120b81f6755b9ebd807e15"
+  },
+  "MaDocGia": "DG001",
+  "MaSach": "S001",
+  "MSNV": "3",
+  "NgayMuon": {
+    "$date": "2026-12-04T00:38:25.598Z"
+  },
+  "NgayTra": {
+    "$date": "2026-12-04T00:00:00.000Z"
+  },
+  "TrangThai": "Đang mượn"
+},
+{
+  "_id": {
+    "$oid": "6b120b8bf6755b9ebd807e16"
+  },
+  "MaDocGia": "DG001",
+  "MaSach": "S001",
+  "MSNV": "3",
+  "NgayMuon": {
+    "$date": "2026-12-04T00:38:35.912Z"
+  },
+  "NgayTra": {
+    "$date": "2026-12-04T00:00:00.000Z"
+  },
+  "TrangThai": "Đang mượn"
+},
+{
+  "_id": {
+    "$oid": "6b120c0cf6755b9ebd807e19"
+  },
+  "MaDocGia": "DG002",
+  "MaSach": "S001",
+  "MSNV": "3",
+  "NgayMuon": {
+    "$date": "2026-12-04T00:40:44.366Z"
+  },
+  "NgayTra": {
+    "$date": "2026-12-04T00:00:00.000Z"
+  },
+  "TrangThai": "Đang mượn"
+}]

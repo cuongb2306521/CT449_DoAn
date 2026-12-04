@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "6b0ec69ec04bb72edec528dd"
+  },
+  "MaNXB": "NXB01",
+  "TenNXB": "Nhà xuất bản Trẻ",
+  "DiaChi": "161B Lý Chính Thắng, Võ Thị Sáu, Quận 3, TP. HCM"
+},
+{
+  "_id": {
+    "$oid": "6b0ec69ec04bb72edec528de"
+  },
+  "MaNXB": "NXB02",
+  "TenNXB": "Nhà xuất bản Kim Đồng",
+  "DiaChi": "55 Quang Trung, Nguyễn Du, Hai Bà Trưng, Hà Nội"
+},
+{
+  "_id": {
+    "$oid": "6b0ec69ec04bb72edec528df"
+  },
+  "MaNXB": "NXB03",
+  "TenNXB": "Nhà xuất bản Giáo Dục Việt Nam",
+  "DiaChi": "81 Trần Hưng Đạo, Hoàn Kiếm, Hà Nội"
+}]

@@ -1,0 +1,28 @@
+[{
+  "_id": {
+    "$oid": "6b0ec69ec04bb72edec528e5"
+  },
+  "MaDocGia": "DG001",
+  "HoLot": "Nguyễn Minh",
+  "Ten": "Anh",
+  "NgaySinh": {
+    "$date": "2002-05-14T00:00:00.000Z"
+  },
+  "Phai": "Nữ",
+  "DiaChi": "Ninh Kiều, Cần Thơ",
+  "DienThoai": "0901234567"
+},
+{
+  "_id": {
+    "$oid": "6b0ec69ec04bb72edec528e6"
+  },
+  "MaDocGia": "DG002",
+  "HoLot": "Micheal",
+  "Ten": "Nam",
+  "NgaySinh": {
+    "$date": "2001-11-22T00:00:00.000Z"
+  },
+  "Phai": "Nam",
+  "DiaChi": "Bình Thủy, Cần Thơ",
+  "DienThoai": "0912345678"
+}]
